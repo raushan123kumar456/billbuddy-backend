@@ -1,0 +1,14 @@
+server:
+  port: 8182
+spring:
+  application:
+    name: split-with-room-mates
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: shabba@12
+    url: jdbc:mysql://localhost:3306/payroomate
+    username: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
